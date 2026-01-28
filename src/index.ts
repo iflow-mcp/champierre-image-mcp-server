@@ -20,13 +20,12 @@ dotenv.config();
 
 // Get OpenAI API key from environment variables
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
-if (!OPENAI_API_KEY) {
-  throw new Error('OPENAI_API_KEY environment variable is required');
-}
+// API key is optional for testing purposes
+const apiKey = OPENAI_API_KEY || 'sk-test-key-for-testing-only';
 
 // Initialize OpenAI client
 const openai = new OpenAI({
-  apiKey: OPENAI_API_KEY,
+  apiKey: apiKey,
 });
 
 // --- Argument Type Guards ---

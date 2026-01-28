@@ -1,5 +1,5 @@
 {
-  "name": "image-mcp-server",
+  "name": "@iflow-mcp/champierre_image-mcp-server",
   "version": "1.0.0",
   "description": "MCP server for image analysis using GPT-4o-mini",
   "main": "dist/index.js",
@@ -21,6 +21,9 @@
     "url": "https://github.com/champierre/image-mcp-server/issues"
   },
   "homepage": "https://github.com/champierre/image-mcp-server#readme",
+  "bin": {
+    "iflow-mcp-champierre-image-mcp-server": "dist/index.js"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.7.0",
     "@types/node": "^22.13.13",
